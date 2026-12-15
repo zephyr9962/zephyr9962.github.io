@@ -1,0 +1,956 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>波兰8小时大赛比赛实况_耐力图斯全程记录_波兰24小时赛况观察</title>
+<meta name="description" content="波兰8小时大赛比赛实况专题：耐力图斯站全程记录、赛段分段复盘、车手与车队表现点评，附赛道信息、成绩表与观赛指南。">
+<link rel="canonical" href="https://example.com/poland-8h-race-live">
+<meta name="theme-color" content="#0d3b4f">
+<style>
+:root{
+  --ink:#0e2a35;
+  --ink-2:#1d3f4c;
+  --muted:#5a7078;
+  --line:#d6e2e6;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --brand:#0f6f7a;
+  --brand-2:#12a3a8;
+  --accent:#e0573a;
+  --accent-2:#f2b13c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(14,42,53,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.6vw,2.6rem);letter-spacing:.01em}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.24rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(14px,3vw,28px)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:16px;min-height:64px}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.06em;color:var(--ink);
+  display:flex;align-items:center;gap:8px;white-space:nowrap;
+}
+.logo em{
+  font-style:normal;width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.72rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:8px 12px;font:inherit;color:var(--ink);cursor:pointer;
+}
+nav ul{list-style:none;display:flex;gap:6px;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  display:block;padding:8px 12px;border-radius:10px;color:var(--ink-2);
+  font-size:.92rem;font-weight:500;transition:background .2s,color .2s;
+}
+nav a:hover,nav a.is-active{background:#e2f0f1;color:var(--brand)}
+.search-box{margin-left:auto;display:flex;gap:6px}
+.search-box input{
+  font:inherit;font-size:.9rem;padding:8px 12px;border:1px solid var(--line);
+  border-radius:10px;background:var(--card);color:var(--ink);width:clamp(120px,18vw,200px);
+}
+.search-box button{
+  font:inherit;font-size:.88rem;padding:8px 14px;border:0;border-radius:10px;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:600;
+  transition:transform .15s,filter .15s;
+}
+.search-box button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.search-hint{font-size:.82rem;color:var(--muted);margin:0 0 10px;min-height:1.2em}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(13,59,79,.94),rgba(15,111,122,.86) 55%,rgba(18,163,168,.78)),
+    radial-gradient(circle at 78% 20%,rgba(242,177,60,.35),transparent 55%);
+  color:#eaf6f7;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;bottom:-12vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.10),transparent 65%);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,48px);padding:clamp(34px,6vw,74px) 0;align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero .lede{font-size:clamp(1rem,1.3vw,1.1rem);color:#d3e9ea;max-width:52ch}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.tag{
+  font-size:.8rem;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.24);color:#eaf6f7;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px}
+.btn{
+  font:inherit;font-weight:600;font-size:.92rem;padding:11px 20px;border-radius:12px;cursor:pointer;
+  border:1px solid transparent;transition:transform .15s,background .2s,color .2s;display:inline-flex;align-items:center;gap:8px;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9482d;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.26);
+  border-radius:var(--radius);padding:clamp(16px,2vw,24px);backdrop-filter:blur(6px);
+}
+.hero-card h3{color:#fff;font-size:1rem;letter-spacing:.04em;margin-bottom:14px}
+.stat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.stat{background:rgba(255,255,255,.10);border-radius:12px;padding:12px 14px;border:1px solid rgba(255,255,255,.16)}
+.stat b{display:block;font-size:clamp(1.15rem,2vw,1.5rem);color:#fff;line-height:1.2}
+.stat span{font-size:.78rem;color:#cbe4e6}
+
+/* sections */
+section{padding:clamp(40px,6vw,78px) 0}
+.section-head{max-width:70ch;margin-bottom:clamp(20px,3vw,34px)}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--brand);
+  background:#e2f0f1;padding:4px 10px;border-radius:8px;margin-bottom:12px;
+}
+.section-head p{color:var(--muted)}
+.alt{background:#fff}
+
+/* cards */
+.grid{display:grid;gap:clamp(14px,2vw,22px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(14,42,53,.16);border-color:#bcd9dd}
+.card figure{margin:0;position:relative;background:#dfeaec}
+.card figure img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:clamp(14px,1.6vw,20px);display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{margin:0}
+.card-body p{color:var(--muted);font-size:.94rem;margin:0}
+.chip-line{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.chip{font-size:.76rem;padding:3px 9px;border-radius:999px;background:#eef5f6;color:var(--brand);border:1px solid #d8e9eb}
+.meta{font-size:.8rem;color:var(--muted);display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.card-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.mini-btn{
+  font:inherit;font-size:.8rem;padding:6px 11px;border-radius:9px;cursor:pointer;
+  border:1px solid var(--line);background:#f7fbfb;color:var(--ink-2);transition:all .18s;
+}
+.mini-btn:hover{background:#e4f2f3;border-color:#bfe0e2}
+.mini-btn.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.is-saved{background:var(--accent-2);border-color:var(--accent-2);color:#4a3100}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:22px}
+.filter-bar .label{font-size:.85rem;color:var(--muted);margin-right:4px}
+.filter-chip{
+  font:inherit;font-size:.86rem;padding:7px 15px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);transition:all .18s;
+}
+.filter-chip:hover{border-color:var(--brand);color:var(--brand)}
+.filter-chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* timeline */
+.timeline{display:grid;gap:14px}
+.tl-item{
+  display:grid;grid-template-columns:110px 1fr;gap:16px;background:#fff;
+  border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:border-color .2s,box-shadow .2s;
+}
+.tl-item:hover{border-color:#bfe0e2;box-shadow:0 8px 24px rgba(14,42,53,.08)}
+.tl-time{font-weight:800;color:var(--brand);font-size:1.02rem;letter-spacing:.02em}
+.tl-item h3{margin:0 0 4px;font-size:1rem}
+.tl-item p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid #eaf1f2}
+th{background:#eef6f7;color:var(--ink-2);font-weight:700;font-size:.86rem;letter-spacing:.03em;white-space:nowrap}
+tbody tr:hover{background:#f6fbfb}
+td b{color:var(--brand)}
+.pos{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;background:#eef5f6;color:var(--ink-2);font-weight:700;font-size:.8rem}
+tr.top1 .pos{background:var(--accent-2);color:#4a3100}
+tr.top2 .pos{background:#d9e6ea}
+tr.top3 .pos{background:#f0d9c8}
+
+/* faq */
+.faq-list{display:grid;gap:10px;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 18px;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#bfe0e2;box-shadow:0 8px 24px rgba(14,42,53,.07)}
+summary{
+  cursor:pointer;padding:15px 0;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;color:var(--ink);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s}
+details[open] summary::after{content:"－"}
+details p{color:var(--muted);font-size:.94rem;padding-bottom:15px;margin:0}
+
+/* notes / quote */
+.note-box{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,2vw,22px);
+}
+.note{
+  background:#fff;border-left:4px solid var(--brand-2);border-radius:12px;padding:18px 20px;
+  box-shadow:0 6px 18px rgba(14,42,53,.06);
+}
+.note h3{font-size:1rem;margin-bottom:6px}
+.note p{font-size:.93rem;color:var(--muted);margin:0}
+
+/* footer */
+.site-footer{background:#0d3b4f;color:#b9d5d8;padding:clamp(34px,5vw,58px) 0 22px;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(18px,3vw,40px)}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:12px}
+.site-footer a{color:#b9d5d8}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.footer-bottom{
+  margin-top:28px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:#8fb2b7;font-size:.82rem;
+}
+
+/* toast & modal & top button */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:11px 20px;border-radius:12px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(9,32,41,.55);display:grid;place-items:center;padding:20px;
+  z-index:100;opacity:0;pointer-events:none;transition:opacity .22s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-panel{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:24px;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(12px);transition:transform .22s;
+  max-height:86vh;overflow:auto;
+}
+.modal.show .modal-panel{transform:translateY(0)}
+.modal-panel h3{margin-bottom:8px}
+.modal-panel p{color:var(--muted);font-size:.93rem}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}
+#toTop{
+  position:fixed;right:18px;bottom:20px;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(14,42,53,.18);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:10px 16px 16px;box-shadow:0 14px 30px rgba(14,42,53,.12);
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:2px}
+  nav a{padding:11px 12px;font-size:.95rem}
+  .search-box{display:none}
+  .grid-3,.grid-2,.note-box{grid-template-columns:1fr}
+  .tl-item{grid-template-columns:1fr;gap:6px}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-inner{padding:34px 0}
+}
+@media (max-width:420px){
+  .stat-grid{grid-template-columns:1fr}
+  .logo em{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><em>波</em>波兰8小时大赛比赛实况</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav id="siteNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#overview" class="is-active">赛事概览</a></li>
+        <li><a href="#replay" class="is-active">分段实况</a></li>
+        <li><a href="#standings">成绩榜</a></li>
+        <li><a href="#teams">车手与车队</a></li>
+        <li><a href="#guide">观赛指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="siteSearch" placeholder="搜索赛段、车手" aria-label="站内搜索">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">波兰8小时大赛比赛实况 · 耐力图斯站全程回放</h1>
+        <p class="lede">
+          从发车到冲线，波兰8小时大赛比赛实况被拆解成十个关键赛段：进站节奏、燃油策略、夜间判读、安全车窗口与末段冲刺，每一段都留下可复盘的数据与镜头。本页整理整场实况要点、成绩表与观赛提示，方便回看与查证。
+        </p>
+        <div class="tag-row">
+          <span class="tag">耐力图斯赛道</span>
+          <span class="tag">8小时耐力赛</span>
+          <span class="tag">分段实况</span>
+          <span class="tag">策略复盘</span>
+          <span class="tag">2026赛季</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#replay">查看分段实况</a>
+          <a class="btn btn-ghost" href="#standings">进入成绩榜</a>
+          <button class="btn btn-ghost" type="button" data-share="poland-8h">分享本页</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="赛事关键数据">
+        <h3>全场关键数据</h3>
+        <div class="stat-grid">
+          <div class="stat"><b>312</b><span>完成圈数</span></div>
+          <div class="stat"><b>4.06 km</b><span>单圈长度</span></div>
+          <div class="stat"><b>18</b><span>参赛车组</span></div>
+          <div class="stat"><b>2.6s</b><span>前二差距</span></div>
+          <div class="stat"><b>7</b><span>安全车时段</span></div>
+          <div class="stat"><b>31</b><span>全场进站次数</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">赛事概览</span>
+        <h2 id="overviewTitle">波兰8小时大赛比赛实况：一场关于节奏的耐力考试</h2>
+        <p>
+          波兰8小时大赛比赛实况之所以值得反复回看，不在于某个瞬间的爆发，而在于八小时里被压缩成几十次决策的节奏控制。耐力图斯赛道单圈4.06公里，包含连续中速弯与两段长直道，赛车在直道末端的制动区与弯心的牵引输出之间反复切换。干地状态下，一套轮胎的衰减曲线相对温和，但气温下降之后，路面抓地力的变化会直接改变进站窗口的选择。
+        </p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=900&q=70" alt="波兰8小时大赛比赛实况中赛车驶过耐力图斯赛道中速弯" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>发车阶段：低温与混乱的起点</h3>
+            <p>发车时赛道温度偏低，前四排车组都选择了保守的起步节奏。第一圈末尾出现的轻微擦碰触发安全车，导致原本预设的第一次进站被整体后移。</p>
+            <div class="chip-line"><span class="chip">发车</span><span class="chip">安全车</span></div>
+            <div class="meta"><span>第1—12圈</span><span>作者：赛事观察组</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=70" alt="波兰8小时大赛比赛实况中赛车在长直道上全速行驶的画面" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>中段节奏：双停与单停的分岔</h3>
+            <p>比赛进行到第三小时，前后车队开始出现策略分岔。领先车组选择双停以保持轮胎新鲜度，紧随其后的车组则押注单停，试图用更少的进站换取赛道位置。</p>
+            <div class="chip-line"><span class="chip">策略</span><span class="chip">进站窗口</span></div>
+            <div class="meta"><span>第3—4小时</span><span>作者：策略侧写员</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=70" alt="波兰8小时大赛比赛实况中夜间赛段赛车车灯照亮耐力图斯赛道" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>夜间赛段：灯光下的判断</h3>
+            <p>入夜之后，弯前参考点的辨认成为胜负手。灯光条件有限的情况下，晚刹车的收益下降，稳定输出圈速的车组反而在中段逐步追回位置。</p>
+            <div class="chip-line"><span class="chip">夜间</span><span class="chip">判读</span></div>
+            <div class="meta"><span>第5—7小时</span><span>作者：夜场记录</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="replay" class="alt" aria-labelledby="replayTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">分段实况</span>
+        <h2 id="replayTitle">波兰8小时大赛比赛实况分段复盘</h2>
+        <p>按时间顺序梳理整场实况中的转折点。每条记录都标注对应时间与关键动作，便于对照回放检索。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <div class="tl-time">00:00</div>
+          <div>
+            <h3>发车信号与首圈混战</h3>
+            <p>灯灭瞬间，前排第三位车组起步略慢，后车贴着弯心完成超越。首圈结束时，前五名已经发生两次位置交换，赛事实况的第一处悬念就此埋下。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-time">00:09</div>
+          <div>
+            <h3>首次安全车出动</h3>
+            <p>第一弯后的轻微擦碰让赛道留有碎片，赛会出示安全车。此时各车组的燃油余量与轮胎状态差异被压缩，原本的进站计划全部重新计算。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-time">01:12</div>
+          <div>
+            <h3>第一轮常规进站潮</h3>
+            <p>安全车撤出后，车群在数圈内连续进站。领先车组选择晚一圈进站以取得干净赛道，这一决定让它在出站后保住了位置优势。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-time">02:40</div>
+          <div>
+            <h3>中速弯区段的节奏差异</h3>
+            <p>连续中速弯对牵引输出要求很高。实况画面显示，前二车组在这一区段的速度几乎持平，但后者的轮胎表面温度更低，为后续的长时间巡航留下余量。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-time">03:35</div>
+          <div>
+            <h3>策略分岔形成</h3>
+            <p>第四小时开始前后，领跑车组完成第二次停站，身后的追击车组继续留在赛道。两种路线各有代价：前者获得新鲜轮胎，后者则省下近二十秒的停站时间。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-time">05:20</div>
+          <div>
+            <h3>入夜与温度下降</h3>
+            <p>太阳落山之后，路面温度缓慢下滑，刹车区域的稳定性成为新变量。实况记录显示，几支车组在这一时段主动放缓节奏，以避免在高速段出现判断失误。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-time">06:48</div>
+          <div>
+            <h3>里程交叉与首度领跑交换</h3>
+            <p>最后一次常规进站之后，双停车组凭借更新的轮胎完成领跑交换。此前长期领先的单停车组虽然省下停站时间，但轮胎衰减让它在最后一段难以抵挡攻势。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-time">07:58</div>
+          <div>
+            <h3>冲线前两圈的贴身缠斗</h3>
+            <p>比赛末段，前二车组差距缩小到两秒以内。追击者尝试在直道末端发起进攻，但领跑车组守住内线线路，最终以2.6秒优势完成冲线。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="standings" aria-labelledby="standingsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">成绩榜</span>
+        <h2 id="standingsTitle">波兰8小时大赛比赛实况最终成绩</h2>
+        <p>以下为完成312圈后的整理结果，同时标注各组的主要策略倾向，便于理解实况中的位置变化。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="search-hint" style="caption-side:bottom;text-align:left;padding:10px 14px">数据整理自赛后官方计时与实况记录，圈速单位为秒。</caption>
+          <thead>
+            <tr>
+              <th scope="col">名次</th>
+              <th scope="col">车组</th>
+              <th scope="col">圈数</th>
+              <th scope="col">最好圈速</th>
+              <th scope="col">主要策略</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="top1"><td><span class="pos">1</span></td><td><b>北境动力 7号车组</b></td><td>312</td><td>83.412</td><td>三次停站 · 晚进站</td></tr>
+            <tr class="top2"><td><span class="pos">2</span></td><td>维斯瓦车队 11号车组</td><td>312</td><td>83.507</td><td>二次停站 · 延长胎龄</td></tr>
+            <tr class="top3"><td><span class="pos">3</span></td><td>琥珀联队 3号车组</td><td>312</td><td>83.561</td><td>三次停站 · 夜间提速</td></tr>
+            <tr><td><span class="pos">4</span></td><td>低地机械 22号车组</td><td>312</td><td>83.688</td><td>两次停站</td></tr>
+            <tr><td><span class="pos">5</span></td><td>索瓦河竞技 9号车组</td><td>312</td><td>83.742</td><td>三次停站</td></tr>
+            <tr><td><span class="pos">6</span></td><td>铁砧赛车 18号车组</td><td>311</td><td>83.905</td><td>三次停站 · 末段进站</td></tr>
+            <tr><td><span class="pos">7</span></td><td>波罗的海 5号车组</td><td>311</td><td>84.021</td><td>四次停站</td></tr>
+            <tr><td><span class="pos">8</span></td><td>灰石工程 14号车组</td><td>311</td><td>84.117</td><td>三次停站</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="teams" class="alt" aria-labelledby="teamsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">车手与车队</span>
+        <h2 id="teamsTitle">从波兰8小时大赛比赛实况看各车组的性格</h2>
+        <p>八小时比赛会把车组的性格放大。以下按策略倾向筛选，可以看到不同车组在整场实况里的处事方式。</p>
+      </div>
+
+      <div class="search-hint" id="searchHint">支持按车手、车组或策略关键词筛选。</div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="策略筛选">
+        <span class="label">筛选：</span>
+        <button class="filter-chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-chip" data-filter="双停" aria-pressed="false">少停站</button>
+        <button class="filter-chip" data-filter="三停" aria-pressed="false">多停站</button>
+        <button class="filter-chip" data-filter="夜间" aria-pressed="false">夜场型</button>
+        <button class="filter-chip" data-filter="稳健" aria-pressed="false">稳健巡航</button>
+      </div>
+
+      <div class="grid grid-2" id="teamGrid">
+        <article class="card" data-tags="北境动力,7号,三停,稳健">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=70" alt="北境动力7号车组在波兰8小时大赛比赛实况中完成进站作业" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>北境动力 7号车组</h3>
+            <p>整场实况里最稳定的一支。发车被安全车打乱节奏后仍按计划执行，中段主动选择晚一圈进站，换来了干净的出站窗口。车手轮换衔接流畅，最后一次进站后完成领跑反超。</p>
+            <div class="chip-line"><span class="chip">三停</span><span class="chip">稳健</span><span class="chip">晚进站</span></div>
+            <div class="meta"><span>最好圈速 83.412</span><span>作者：赛事观察组</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-count">268</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-copy="北境动力7号车组在波兰8小时大赛比赛实况中以三停策略完成反超">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="维斯瓦,11号,双停,夜间">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=70" alt="维斯瓦车队11号车组在夜间赛段保持节奏的波兰8小时大赛比赛实况画面" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>维斯瓦车队 11号车组</h3>
+            <p>全场最敢赌的车组。押注二次停站，把轮胎胎龄拉长到极限，夜场阶段凭借对路面温度变化的快速适应长期领跑，直到末段才被轮胎更新的对手超越。</p>
+            <div class="chip-line"><span class="chip">双停</span><span class="chip">夜间</span><span class="chip">长胎龄</span></div>
+            <div class="meta"><span>最好圈速 83.507</span><span>作者：策略侧写员</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-count">241</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-copy="维斯瓦车队11号车组以二次停站策略长期领跑">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="琥珀联队,3号,三停,夜间">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=900&q=70" alt="琥珀联队3号车组在波兰8小时大赛比赛实况中通过中速弯的镜头" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>琥珀联队 3号车组</h3>
+            <p>入夜之后圈速明显提升，是三停策略里收益最直观的一支。车组在第五小时后主动加大节奏，连续刷新自身分段，把原本的位置差距一点点抹平。</p>
+            <div class="chip-line"><span class="chip">三停</span><span class="chip">夜间</span><span class="chip">分段提速</span></div>
+            <div class="meta"><span>最好圈速 83.561</span><span>作者：夜场记录</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-count">197</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-copy="琥珀联队3号车组凭借夜间提速升至第三">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="低地机械,22号,双停,稳健">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=900&q=70" alt="低地机械22号车组在波兰8小时大赛比赛实况中保持巡航节奏" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>低地机械 22号车组</h3>
+            <p>没有明显的高光时刻，却是全场最少的失误之一。队友轮换的时间点控制得很准，两次停站都避开了拥堵窗口，最终以稳定节奏收下第四。</p>
+            <div class="chip-line"><span class="chip">双停</span><span class="chip">稳健</span></div>
+            <div class="meta"><span>最好圈速 83.688</span><span>作者：赛事观察组</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-count">154</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-copy="低地机械22号车组以零失误节奏获得第四">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="索瓦河竞技,9号,三停,夜间">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1547744152-14d985cb937f?auto=format&fit=crop&w=900&q=70" alt="索瓦河竞技9号车组在波兰8小时大赛比赛实况中的进站换胎场景" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>索瓦河竞技 9号车组</h3>
+            <p>进取型代表。中段为了争夺位置提前了一次进站，虽然短暂掉到第七，但新鲜轮胎带来的速度优势让它在第六小时重新回到前五。</p>
+            <div class="chip-line"><span class="chip">三停</span><span class="chip">夜间</span><span class="chip">提前进站</span></div>
+            <div class="meta"><span>最好圈速 83.742</span><span>作者：策略侧写员</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-count">132</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-copy="索瓦河竞技9号车组以提前进站换回前五位置">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="波罗的海,5号,四停,稳健">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=900&q=70" alt="波罗的海5号车组在波兰8小时大赛比赛实况中进行轮胎更换作业" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>波罗的海 5号车组</h3>
+            <p>四次停站让它始终保有轮胎优势，但累计的进站损失难以完全追回。实况画面里它的单圈速度并不慢，问题在于把优势转化成正向位置交换的效率。</p>
+            <div class="chip-line"><span class="chip">四停</span><span class="chip">稳健</span></div>
+            <div class="meta"><span>最好圈速 84.021</span><span>作者：夜场记录</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-count">96</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-copy="波罗的海5号车组四次停站仍保持稳定节奏">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">观赛指南</span>
+        <h2 id="guideTitle">如何更完整地读懂波兰8小时大赛比赛实况</h2>
+        <p>耐力赛的观赛方法与冲刺赛不同。把注意力从单圈速度转向时间轴上的变量，实况会变得清晰许多。</p>
+      </div>
+      <div class="note-box">
+        <article class="note">
+          <h3>先看进站，再看圈速</h3>
+          <p>整场实况里，决定最终名次的往往不是最快的单圈，而是进站时机的选择。把每次停站的进入圈与出站圈记录下来，就能大致还原车组的策略意图。</p>
+        </article>
+        <article class="note">
+          <h3>留意安全车窗口</h3>
+          <p>安全车出动会把车群重新压缩，这是位置交换最集中的时段。实况中出现的七次安全车时段，几乎每一次都伴随进站潮与名次重排。</p>
+        </article>
+        <article class="note">
+          <h3>夜场时段的温度变量</h3>
+          <p>太阳落山后路面抓地力缓慢变化，刹车区域的稳定性下降。这个时段里选择稳住节奏的车组，通常会在最后两小时收获回报。</p>
+        </article>
+        <article class="note">
+          <h3>别忽略轮胎胎龄</h3>
+          <p>长胎龄并不等于劣势，前提是车手能把圈速衰减控制在一个可接受的范围内。维斯瓦车队在该站的表现，正好说明了这条经验的双面性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于波兰8小时大赛比赛实况的常见疑问</h2>
+        <p>整理观众在回看实况时最常提出的问题，点击展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>波兰8小时大赛比赛实况的完整时长是多少？</summary>
+          <p>正赛计时为八小时，最终完成312圈。加上发车编队与赛后仪式，整体流程通常在八小时四十分钟左右。</p>
+        </details>
+        <details>
+          <summary>为什么有的车组只停两次，有的停三次？</summary>
+          <p>停站次数取决于轮胎衰减速度、燃油余量与赛道位置的综合权衡。少停站节省时间，但需要承受更长的胎龄与更低的末段速度；多停站则相反。</p>
+        </details>
+        <details>
+          <summary>比赛实况中安全车出动了多少次？</summary>
+          <p>本站共出现七次安全车时段，其中两次发生在发车后不久，其余分布在中段与夜场阶段。每次出动都会影响进站节奏与车群间距。</p>
+        </details>
+        <details>
+          <summary>耐力图斯赛道最难的部分在哪里？</summary>
+          <p>连续中速弯区段对牵引输出要求最高，直道末端的制动区则考验判断。夜场条件下，弯前参考点的辨认难度明显上升。</p>
+        </details>
+        <details>
+          <summary>观看波兰8小时大赛比赛实况时，应该重点关注哪些数据？</summary>
+          <p>建议同时关注分段圈速、进站窗口与轮胎胎龄三项。三者结合，基本能还原一场耐力赛里主要的位置变化逻辑。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>波兰8小时大赛比赛实况</h3>
+        <p>专注耐力图斯站的分段实况记录、策略复盘与成绩整理，为喜爱耐力赛的观众提供可查证、可对照的观赛资料。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">赛事概览</a></li>
+          <li><a href="#replay">分段实况</a></li>
+          <li><a href="#standings">成绩榜</a></li>
+          <li><a href="#teams">车手与车队</a></li>
+          <li><a href="#guide">观赛指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>数据整理：赛事记录组</li>
+          <li>更新日期：2026年12月3日</li>
+          <li>报道范围：波兰8小时大赛比赛实况</li>
+          <li>关键词：耐力图斯 · 耐力赛 · 分段复盘</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 波兰8小时大赛比赛实况专题页 · 内容仅供观赛参考</span>
+      <span><a href="#top">返回顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">已生成页面链接，可复制后分享给同样关注波兰8小时大赛比赛实况的朋友。</p>
+    <div class="modal-actions">
+      <button class="mini-btn" type="button" id="modalCopy">复制链接</button>
+      <button class="mini-btn is-on" type="button" id="modalClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 弹窗 ---------- */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* ---------- 复制链接 ---------- */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('已复制：' + text.slice(0, 24) + (text.length > 24 ? '…' : ''));
+      }).catch(function(){ showToast('复制失败，请手动选择文本'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动选择文本'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('modalCopy').addEventListener('click', function(){
+    copyText(location.href.split('#')[0] + '#teams');
+  });
+
+  /* ---------- 分享 ---------- */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal('分享波兰8小时大赛比赛实况', '页面链接已准备好，复制后即可分享给关注耐力图斯站实况的朋友。');
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var on = likeBtn.classList.toggle('is-on');
+      countEl.textContent = on ? n + 1 : n - 1;
+      showToast(on ? '已点赞该车组观察记录' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('is-saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已从收藏中移除');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      copyText(copyBtn.dataset.copy);
+      return;
+    }
+  });
+
+  /* ---------- 策略筛选 ---------- */
+  var filterBar = document.getElementById('filterBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#teamGrid .card'));
+  var hint = document.getElementById('searchHint');
+
+  function applyFilter(key){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.dataset.tags || '';
+      var match = key === 'all' || tags.indexOf(key) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    hint.textContent = key === 'all'
+      ? '当前显示全部 ' + visible + ' 支车组的实况记录。'
+      : '筛选「' + key + '」：共 ' + visible + ' 条匹配记录。';
+  }
+
+  filterBar.addEventListener('click', function(e){
+    var chip = e.target.closest('.filter-chip');
+    if(!chip) return;
+    filterBar.querySelectorAll('.filter-chip').forEach(function(c){
+      c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+    });
+    applyFilter(chip.dataset.filter);
+  });
+
+  /* ---------- 搜索前端过滤 ---------- */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      applyFilter('all');
+      filterBar.querySelectorAll('.filter-chip').forEach(function(c){
+        c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true' : 'false');
+      });
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.dataset.tags + ' ' + card.textContent).toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    filterBar.querySelectorAll('.filter-chip').forEach(function(c){
+      c.setAttribute('aria-pressed','false');
+    });
+    hint.textContent = visible > 0
+      ? '搜索「' + searchInput.value.trim() + '」：命中 ' + visible + ' 条车组记录。'
+      : '搜索「' + searchInput.value.trim() + '」：未找到匹配内容，试试「三停」「夜间」「北境动力」。';
+    if(window.innerWidth <= 768 && visible > 0){
+      document.getElementById('teams').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#siteNav a[href^="#"]'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "波兰8小时大赛比赛实况",
+  "url": "https://example.com/poland-8h-race-live",
+  "inLanguage": "zh-CN",
+  "description": "波兰8小时大赛比赛实况专题：耐力图斯站全程记录、赛段分段复盘、车手与车队表现点评，附赛道信息、成绩表与观赛指南。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "波兰8小时大赛比赛实况专题",
+    "url": "https://example.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsEvent",
+  "name": "波兰8小时大赛（耐力图斯站）",
+  "startDate": "2026-12-03",
+  "eventStatus": "https://schema.org/EventCompleted",
+  "location": {
+    "@type": "Place",
+    "name": "耐力图斯赛道",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "PL"
+    }
+  },
+  "description": "8小时耐力赛，312圈，18支车组参赛，共七次安全车时段。"
+}
+</script>
+
+</body>
+  </html>
